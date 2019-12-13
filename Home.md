@@ -1,7 +1,7 @@
 Welcome to the Balancing Fan wiki!
 
 In this GitHub repository you will find the following files:
-* Accelerometer test
+* [Accelerometer test](https://github.com/mluperon/ECE388/wiki/Accelerometer-Test)
 * ECE388_PID
 * LCD Display test
 * Main Program
