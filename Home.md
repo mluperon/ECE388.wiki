@@ -10,3 +10,5 @@ In this GitHub repository you will find the following files:
 * ROTARY ENCODER NOTES
 * floatConvert.txt
 * itoa.txt
+
+Click on any of the following files in the bulleted list for a more detailed description on the files usage in the development of the project.
